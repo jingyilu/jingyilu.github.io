@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-[View full CV (PDF)](/files/JLu_CV.pdf)
+[View full CV (PDF)](/files/JLu_CV.pdf){:target="_blank"}
 
 Education
 ------
