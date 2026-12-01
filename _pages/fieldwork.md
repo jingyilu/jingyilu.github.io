@@ -18,7 +18,7 @@ Regions of field research
 
 
 ### Southern China
-2019-2021; 2023: Yunnan, Sichuan, Guangxi, Guangdong, Fujian
+2019-2021; 2023: Yunnan, Sichuan, Hainan, Guangxi, Guangdong, Fujian
 
 
 ### Vietnam

@@ -36,7 +36,7 @@ model in the origin of _Aeschynanthus acuminatus_. _New Phytol._ 249(6):3137-314
 
 <!-- ### In Review-->
 
-### In Preperation
+### In Preparation
 
 1. **J-Y Lu**, YW Xing, H T Luu, RH Ree. In Prep. Pollinator-driven divergence and speciation in three _Aeschynanthus_ species.
 2. C-C Yu, Y-L Huang, T-T He, T Ito, K-F Chung, **J-Y Lu**. In Prep. The origin of endemic diversity on a geologically
