@@ -17,7 +17,7 @@ I’m originally from Taiwan and earned my PhD in Evolutionary Biology at the Un
 <!-- Block: research highlight — image right -->
 <section class="research-block image-right">
   <div class="research-block__text">
-    <h2>Research Highlight</h2>
+    <h3>Research Highlight</h3>
 
     <h3>Why does a sunbird-pollinated lineage have a species in Taiwan, where sunbirds are absent?</h3>
 
