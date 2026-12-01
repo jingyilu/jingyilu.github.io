@@ -29,14 +29,13 @@ Hello, I’m Jing-Yi Lu, a botanist and evolutionary biologist working with Dr. 
   </figure>
 
   <div class="research-block__text">
-    <h2>Research Highlight</h2>
+    <h3>Research Highlight</h3>
 
-    <p><strong>Why does a sunbird-pollinated lineage have a species in Taiwan, where sunbirds are absent?</strong> In Taiwan, generalist passerines pollinate <em>Aeschynanthus acuminatus</em>. Did the species originate when a sunbird-pollinated ancestor reached the island? Genomic evidence instead placed the species’ origin on the mainland Asia, where both sunbirds and generalist passerines visit its flowers. How did this broader pollinator niche shape the plant’s geographic history? <strong><a href="{{ '/research/' | relative_url }}">Explore the research →</a></strong></p>
+    <p>
+    <strong>Why does a sunbird-pollinated lineage have a species in Taiwan, where sunbirds are absent?</strong> In Taiwan, generalist passerines pollinate <em>Aeschynanthus acuminatus</em>. Did the species originate when a sunbird-pollinated ancestor reached the island? Genomic evidence instead placed the species’ origin on the mainland Asia, where both sunbirds and generalist passerines visit its flowers. How did this broader pollinator niche shape the plant’s geographic history? <strong><a href="{{ '/research/' | relative_url }}">Explore the research →</a></strong>
+    </p>
   </div>
 </section>
-
-
-<br> <!-- Empty lines added here -->
 
 <figure class="expedition-photo">
   <img src="{{ '/images/Lu_01.jpg' | relative_url }}"
