@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-[Full CV](https://github.com/jingyilu/jingyilu.github.io/tree/main/files/JLu_CV.pdf)
+[View full CV (PDF)](/files/JLu_CV.pdf)
 
 Education
 ------
